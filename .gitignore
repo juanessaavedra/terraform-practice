@@ -1,0 +1,11 @@
+.terraform/
+terraform.tfstate
+terraform.tfstate.backup
+*.tfvars
+*.tfstate*
+*.tfvars
+*.auto.tfvars
+crash.log
+.terraform.lock.hcl
+nginx-server.key
+nginx-server.key.pub
